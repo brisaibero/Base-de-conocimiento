@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "de250ff9de77449b",
+    "type": "split",
+    "children": [
+      {
+        "id": "0ccac7d51f4d7870",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "63ddab9d1a03a743",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00_instrucciones_del_proyecto.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "00_instrucciones_del_proyecto"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c0541187abf330e1",
+    "type": "split",
+    "children": [
+      {
+        "id": "3cbe99ecb1be0029",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "09cca3e47e607647",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "8fd22f9330a4bcee",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "7aa9af78465dee1b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "b0e56bddff50a7ce",
+    "type": "split",
+    "children": [
+      {
+        "id": "b300be2e844b68ee",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6007e9870630cd33",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "00_instrucciones_del_proyecto.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de 00_instrucciones_del_proyecto"
+            }
+          },
+          {
+            "id": "c789f55a31448bf9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "00_instrucciones_del_proyecto.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de 00_instrucciones_del_proyecto"
+            }
+          },
+          {
+            "id": "d07a03170b9917b4",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "0522c4b66260ffcc",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "9c36f8901c614c32",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "00_instrucciones_del_proyecto.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de 00_instrucciones_del_proyecto"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "63ddab9d1a03a743",
+  "lastOpenFiles": [
+    "12_hallazgos_nps.md",
+    "11_hallazgos_valoracion_general.md",
+    "10_diagnostico_base_p2026.md",
+    "05_guia_de_nps_queremos_escucharte.md",
+    "02_diccionario_analitico_del_instrumento.md",
+    "03_reglas_metodologicas_para_analisis.md",
+    "00_instrucciones_del_proyecto.md",
+    "04_guia_para_presentacion_30_minutos.md",
+    "01_contexto_metodologico_queremos_escucharte.md",
+    "QE_p2026_Analisis_Preliminar.pptx",
+    "19_discapacidad_seguridad_lectura_general.md",
+    "18_trayectorias_segmentos.md",
+    "17_profundizacion_version_extensa.md",
+    "16_motivos_experiencia_no_mejor.md",
+    "15_sintesis_hallazgos_para_ppt.md.tmp.10596.2f03e22e7d85",
+    "19_discapacidad_seguridad_lectura_general.md.tmp.10596.cd776d9f427b",
+    "18_trayectorias_segmentos.md.tmp.10596.dd926a967e48",
+    "17_profundizacion_version_extensa.md.tmp.10596.9ee8f408bbb5",
+    "16_motivos_experiencia_no_mejor.md.tmp.10596.c2dce186dccb",
+    "15_sintesis_hallazgos_para_ppt.md",
+    "14_autoseleccion_corto_vs_extenso.md",
+    "13_matriz_alineacion_y_brecha.md",
+    "09_texto_para_campo_instrucciones_claude.md",
+    "15_sintesis_hallazgos_para_ppt.md.tmp.29840.2d67d098b3c3",
+    "14_autoseleccion_corto_vs_extenso.md.tmp.29840.12137856f19e",
+    "13_matriz_alineacion_y_brecha.md.tmp.29840.3fb263f7d2cd",
+    "12_hallazgos_nps.md.tmp.29840.1cbe103897e1",
+    "2026-06-16.md",
+    "Sin título.canvas",
+    "08_prompt_inicial_para_analizar_base.md",
+    "07_notas_sobre_la_base_y_variables.md",
+    "06_guia_de_segmentacion_y_cruces.md"
+  ]
+}
